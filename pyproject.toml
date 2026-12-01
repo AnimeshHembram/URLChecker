@@ -23,7 +23,7 @@ classifiers = [
     "Programming Language :: Python :: 3.13",
     "Topic :: Internet :: WWW/HTTP :: Site Management :: Link Checking",
 ]
-dependencies = ["httpx>=0.28.1,<0.29"]
+dependencies = ["httpx>=0.28.1,<0.30"]
 
 [project.urls]
 Homepage = "https://github.com/AnimeshHembram/URLChecker"
